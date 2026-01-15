@@ -2,8 +2,7 @@
  * @file cafetaria.h
  * @brief EWU Cafeteria Management System
  * @date 27 December 2025
- * @author Team: Atik, Jawad, Razu, Bisty
- * @copyright EWU Computer Science & Engineering
+ * @copyright Jawad
  */
 #ifndef Cafetaria_h
 #define Cafetaria_h
